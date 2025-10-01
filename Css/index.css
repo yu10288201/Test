@@ -1,0 +1,75 @@
+.content .article {
+  width: 800px;
+  background-color: white;
+  margin-right: 20px;
+}
+
+.article .tab {
+  background-color: yellow;
+  height: 40px;
+  line-height: 40px;
+  border-bottom: 1px solid gray;
+}
+
+.tab-content,
+.articlelist {
+  padding-left: 20px;
+}
+
+
+.article .tab span {
+  margin-right: 20px;
+}
+
+.articlelist li {
+  border-bottom: 0.5px solid #eee;
+  height: 80px;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.article .textcontent {
+  flex: 1;
+  padding-right: 10px;
+}
+
+.article .abstract {
+  padding-left: 10px;
+}
+
+.articlelist .entryfooter {
+  display: flex;
+  justify-content: space-between;
+}
+
+.side-right .check-in {
+  padding: 10px;
+  background-color: white;
+  height: 80px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.check-in .Hello {
+  padding: 15px;
+}
+
+.check-in .Hello span {
+  font-size: 12px;
+}
+
+.side-right .detali ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 2px;
+  padding: 1px;
+}
+
+.side-right .detali li {
+  font-size: 10px;
+  flex: 0 0 auto;
+  white-space: nowrap;
+}

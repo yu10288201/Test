@@ -1,0 +1,170 @@
+.content {
+  padding-left: 350px;
+  padding-right: 350px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.course {
+  width: 750px;
+  background-color: white;
+}
+
+.nav,
+.nav a {
+  color: #aaafba;
+}
+
+.nav {
+  padding-top: 15px;
+}
+
+.label_course {
+  padding: 5px 15px;
+  display: flex;
+  align-items: center;
+}
+
+.label_course span {
+  display: inline-block;
+  width: 60px;
+}
+
+.label_course .list {
+  flex: 1;
+  margin-left: 10px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.label_course .list .labels {
+  flex: 1;
+}
+
+.label_course .list .labels a {
+  margin-right: 5px;
+  border: 1px solid gainsboro;
+}
+
+.label_course .list .labels.types a {
+  margin-right: 12px;
+}
+
+.choicebox {
+  border-top: 1px solid black;
+  margin: 10px 15px;
+  padding-top: 5px;
+  display: flex;
+  flex: 1;
+  justify-content: space-between;
+}
+
+.booksList li {
+  padding: 15px;
+  display: flex;
+}
+
+.booksList li .text {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+  line-clamp: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cover {
+  margin-right: 10px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 120px;
+  height: 200px;
+  background-image: url(../Assests/picture/books/image.png);
+}
+
+.information div,
+.information h3 {
+  margin-bottom: 10px;
+}
+
+.information .avatar {
+  background-image: url(../Assests/picture/yc.jpg);
+  height: 25px;
+  width: 25px;
+  display: block;
+  background-size: cover;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.information .author {
+  display: flex;
+}
+
+.author div,
+.other div {
+  margin-right: 5px;
+}
+
+.information .other {
+  display: flex;
+}
+
+.course-center,
+.promotion-center {
+  display: flex;
+  height: 80px;
+  line-height: 80px;
+  padding-left: 20px;
+}
+
+.ad {
+  height: 200px;
+}
+
+.ad img {
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 230px;
+  height: 200px;
+  background-image: url(../Assests/picture/lulu.png);
+}
+
+.introduction {
+  padding: 10px 20px;
+}
+
+.introduction .a {
+  padding-bottom: 10px;
+  margin-top: 10px;
+  font-size: 14px;
+  border-bottom: 1px solid black;
+}
+
+.officeAccount {
+  margin-top: 5px;
+}
+
+.officeAccount img {
+  margin-top: 5px;
+  width: 180px;
+  height: 80px;
+  object-fit: contain; 
+  object-position: center;
+}
+
+.add{
+  padding: 10px;
+  display: flex;
+}
+
+.add .advice,
+.add .beAuthor{
+  flex: 1;
+  text-align: center;
+}
+
+.add .advice{
+  border-left: 1px solid black;
+}

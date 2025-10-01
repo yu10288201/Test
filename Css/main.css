@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f2f3f5;
+  min-height: 100vh;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: #333;
+}
+
+
+.header {
+  width: 100%;
+  position: fixed;
+  padding-left: 150px;
+  display: flex;
+  align-items: center;
+  height: 60px;
+  margin-bottom: 20px;
+  line-height: 30px;
+  background-color: white;
+}
+
+.header-logo {
+  margin-right: 20px;
+}
+
+.header-link a {
+  margin-right: 15px;
+}
+
+.header input {
+  margin-left: 80px;
+  height: 30px;
+  width: 300px;
+  margin-right: 20px;
+}
+
+.header .Creator {
+  padding: 5px;
+  color: white;
+  background-color: #1e80ff;
+  margin-right: 20px;
+}
+
+.header .VIP {
+  margin-right: 20px;
+}
+
+.header .log_register {
+  background-color: #f4f9ff;
+}
+
+.header .log_register a {
+  color: #007fff;
+  padding: 5px;
+}
+
+.content {
+  padding-top: 80px;
+  display: flex;
+  align-items: flex-start;
+}
+
+
+.side-navigator {
+  margin-right: 20px;
+  padding-top: 10px;
+  margin-left: 230px;
+  display: block;
+  width: 150px;
+  background-color: white;
+}
+
+.side-navigator li {
+  display: flex;
+  margin-bottom: 10px;
+  align-items: center;
+  justify-content: center;
+}
+
+.side-right {
+  width: 230px;
+  align-items: flex-start
+}
+
+.side-right .block {
+  margin-bottom: 20px;
+  background-color: white;
+}
+
+.side-right .head {
+  border-bottom: 0.5px solid #eee;
+  display: flex;
+  padding: 10px 15px;
+  justify-content: space-between;
+}
+
+.side-right .checkMore a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #aaafba;
+  border-top: 0.5px solid #eee;
+}
+
+.side-right li {
+  margin-bottom: 5px;
+  padding: 5px 15px;
+}
+
+
+.checkMore {
+  height: 50px;
+  line-height: 50px;
+}

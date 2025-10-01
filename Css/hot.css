@@ -1,0 +1,253 @@
+.recommended li  a{
+  color: #aaafba;
+}
+
+.content .share {
+  width: 800px;
+  margin-right: 20px;
+}
+
+.content .share .mycomment,
+.content .share .comments li {
+  background-color: white;
+  margin-bottom: 15px;
+}
+
+.edit {
+  position: relative;
+  display: flex;  
+}
+
+.edit textarea {
+  margin: 20px;
+  flex: 1;
+  height: 100px;
+  padding: 10px;
+  resize: none;
+}
+
+.edit .counter {
+  position: absolute;
+  bottom: 30px;
+  right: 25px;
+  font-size: 12px;
+  color: #999;
+}
+
+.edit .circle {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  font-size: 12px;
+}
+
+.footer {
+  padding: 0 20px 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer button {
+  color: white;
+  border: none;
+  height: 40px;
+  width: 100px;
+  background-color: #abcdff;
+}
+
+.share .comments li {
+  padding: 20px;
+}
+
+.user-header {
+  position: relative;
+  display: flex;
+}
+
+.user-header .avatar a {
+  background-image: url(../Assests/picture/sk.jpg);
+  height: 50px;
+  width: 50px;
+  display: block;
+  background-size: cover;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.user-header .information {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.user-header .detail {
+  display: flex;
+  font-size: 12px;
+}
+
+.user-header .detail .interval {
+  margin: 0 5px;
+}
+
+.comments .view {
+  margin-top: 10px;
+  padding-left: 60px;
+}
+
+.comments .more {
+  position: absolute;
+  right: 10px;
+}
+
+.comments .like {
+  display: flex;
+  justify-content: space-between;
+}
+
+.comments .liker {
+  display: flex;
+}
+
+.comments .liker .list {
+  display: flex;
+}
+
+.comments .liker .lable {
+  margin-left: 5px;
+}
+
+.comments .liker .liker_1 {
+  background-image: url(../Assests/picture/ps.jpg);
+  height: 20px;
+  width: 20px;
+  display: block;
+  background-size: cover;
+  border-radius: 50%;
+  margin-right: -5px;
+}
+
+.comments .liker .liker_2 {
+  background-image: url(../Assests/picture/wz.jpg);
+  height: 20px;
+  width: 20px;
+  display: block;
+  background-size: cover;
+  border-radius: 50%;
+  margin-right: -5px;
+}
+
+.comments .liker .liker_3 {
+  background-image: url(../Assests/picture/dr.jpg);
+  height: 20px;
+  width: 20px;
+  display: block;
+  background-size: cover;
+  border-radius: 50%;
+}
+
+.side-right .user {
+  padding: 5px 10px;
+}
+
+.todo a {
+  background-image: url(../Assests/picture/y.jpg);
+  height: 50px;
+  width: 50px;
+  display: block;
+  background-size: cover;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.instruction {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+}
+
+.instruction .nouser {
+  color: #4180ff;
+}
+
+.instruction .tip {
+  margin-top: 5px;
+  font-size: 13px;
+  color: #aaafba
+}
+
+.usercenter {
+  border-bottom: 1px solid gray;
+  padding: 20px 0;
+}
+
+.userdata {
+  display: flex;
+  justify-content: space-between;
+  margin: 25px 0;
+}
+
+.userdata .media {
+  color: #aaafba;
+}
+
+.hots .list .content_show {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.hots .head {
+  height: 60px;
+  display: flex;
+  align-items: center;
+}
+
+
+.hots .list .data,
+.hots .list .data .like,
+.hots .list .data .comments {
+  display: flex;
+  color: #aaafba;
+  font-size: 12px;
+}
+
+.hots .list .data {
+  margin-top: 5px;
+}
+
+
+.hots .list .data .interval {
+  margin: 0 3px;
+}
+
+
+.hotNews .list a {
+  font-size: 13px;
+}
+
+.hotNews .list li {
+  display: flex;
+  justify-content: space-between;
+}
+
+.hotNews .list .hotdata {
+  display: flex;
+  align-items: center;
+  font-size: 11px;
+  color: #aaafba
+}
+
+.howToPlay {
+  display: flex;
+  padding: 0 30px;
+  justify-content: center;
+  align-items: center;
+  height: 80px;
+  gap: 5px;
+}

@@ -1,0 +1,191 @@
+.content {
+  width: 100%;
+  background-color: #232323;
+  padding: 0 300px;
+}
+
+.watch {
+  margin-bottom: 15px;
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+}
+
+
+
+.window .head {
+  padding: 0 15px;
+  justify-content: space-between;
+  height: 40px;
+  margin-bottom: 5px;
+  display: flex;
+  background-color: white;
+}
+
+.window .head_left {
+  padding: 3px;
+  font-size: 12px;
+  align-items: center;
+}
+
+.window .head_left .title {
+  margin-bottom: 3px;
+}
+
+.window .head_right {
+  line-height: 40px;
+  color: #aaafba;
+  display: flex;
+}
+
+.window .head_right .share {
+  margin-left: 10px;
+}
+
+.window .player video {
+  height: 400px;
+  width: 100%;
+}
+
+.left {
+  flex: 1;
+  border-bottom: 10px;
+}
+
+.right {
+  background-color: black;
+  height: calc(40px + 5px + 400px);
+  padding: 10px;
+  margin-left: 20px;
+  width: 220px;
+  box-sizing: border-box;
+}
+
+.right .videolist {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: 10px;
+}
+
+.right .videolist .item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid black;
+  overflow: hidden;
+  flex: 1;
+  box-sizing: border-box;
+}
+
+.right .videolist .item a {
+  display: block;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.item a img {
+  display: block;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.livelist {
+  background-color: white;
+  margin: 10px 300px;
+  padding: 0 15px;
+}
+
+.livelist .title {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  font-weight: 700;
+}
+
+.label_course {
+  padding: 5px 0;
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.label_course span {
+  display: inline-block;
+  width: 80px;
+}
+
+.label_course .list {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.label_course .list .labels {
+  flex: 1;
+}
+
+.label_course .list .labels a {
+  padding: 8px;
+  margin-right: 20px;
+  color: #515767;
+  border-radius: 5px;
+}
+
+.label_course .list .labels .active {
+  background-color: #eaf2ff;
+  color: #1e80ff;
+}
+
+
+.livelist .videolist {
+  margin-top: 5px;
+}
+
+.livelist .videolist ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.livelist .videolist li {
+  position: relative;
+  width: 25%;
+  height: 200px;
+}
+
+.livelist .videolist .liveitem {
+  padding: 5px;
+}
+
+.re {
+  position: absolute;
+  top: 5%;
+  left: 7%;
+  background-color: skyblue;
+  border-radius: 10px;
+}
+
+.imgcontainer {
+  border: 1px solid black;
+  height: 120px;
+  width: 100%;
+  background-image: url(../Assests/picture/wz.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin-bottom: 8px;
+}
+
+
+.titlecontainer {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+  line-clamp: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 8px;
+}
