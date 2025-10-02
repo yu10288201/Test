@@ -148,7 +148,6 @@
 .livelist .videolist ul {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
 }
 
 .livelist .videolist li {

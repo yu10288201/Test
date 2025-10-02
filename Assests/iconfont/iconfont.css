@@ -1,8 +1,9 @@
 @font-face {
-  font-family: "iconfont"; /* Project id 4976299 */
-  src: url('iconfont.woff2?t=1759273025425') format('woff2'),
-       url('iconfont.woff?t=1759273025425') format('woff'),
-       url('iconfont.ttf?t=1759273025425') format('truetype');
+  font-family: "iconfont";
+  /* Project id 4976299 */
+  src: url('iconfont.woff2?t=1759416353565') format('woff2'),
+    url('iconfont.woff?t=1759416353565') format('woff'),
+    url('iconfont.ttf?t=1759416353565') format('truetype');
 }
 
 .iconfont {
@@ -11,6 +12,177 @@
   font-style: normal;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-Magnifier:before {
+  content: "\e62d";
+  font-size: 25px;
+}
+
+.icon-huanyihuan:before {
+  content: "\e68c";
+}
+
+.icon-guanzhu:before {
+  content: "\e601";
+}
+
+.icon-biaoqing:before {
+  content: "\e602";
+}
+
+.icon-android:before {
+  content: "\e669";
+}
+
+.icon-haibao:before {
+  content: "\e613";
+}
+
+.icon-tupian:before {
+  content: "\e67f";
+}
+
+.icon-zonghe:before {
+  content: "\e69e";
+}
+
+.icon-pinglun:before {
+  content: "\e6ad";
+}
+
+.icon-lianjie:before {
+  content: "\e6c8";
+}
+
+.icon-icon:before {
+  content: "\e651";
+}
+
+.icon-tuiguangzhuanshi:before {
+  content: "\e605";
+  font-size: 40px;
+  margin-right: 10px;
+  color: gold;
+}
+
+.icon-shuxin:before {
+  content: "\e622";
+  font-size: 50.5px;
+  color: #4180ff;
+}
+
+.icon-tuijianwei:before {
+  content: "\e695";
+}
+
+.icon-share-s:before {
+  content: "\e653";
+}
+
+.icon-weizhi:before {
+  content: "\e8ff";
+}
+
+.icon-rengongzhineng:before {
+  content: "\e652";
+}
+
+.icon-kaifagongju:before {
+  content: "\e820";
+}
+
+.icon-sanjiaoxing:before {
+  content: "\eb12";
+}
+
+.icon-zuozhe:before {
+  content: "\e65c";
+}
+
+.icon-kecheng:before {
+  content: "\e609";
+  font-size: 40px;
+  margin-right: 10px;
+  color: #4180ff;
+}
+
+.icon-zuixingengxin:before {
+  content: "\e620";
+}
+
+.icon-zhibo:before {
+  content: "\e63b";
+}
+
+.icon-_qianduankaifa:before {
+  content: "\e611";
+}
+
+.icon-houduankaifa:before {
+  content: "\e62a";
+}
+
+.icon-bijian-copy:before {
+  content: "\e603";
+  font-size: 50px;
+  color: #4180ff;
+}
+
+.icon-16:before {
+  content: "\e625";
+}
+
+.icon-huati:before {
+  content: "\e8b1";
+}
+
+.icon-guanzhu1:before {
+  content: "\e8b2";
+}
+
+.icon-paihangbang:before {
+  content: "\e8b3";
+}
+
+.icon-rili:before {
+  content: "\e8b4";
+}
+
+.icon-huiyuan:before {
+  content: "\e8c5";
+}
+
+.icon-remen:before {
+  content: "\e8c9";
+}
+
+.icon-daima:before {
+  content: "\e631";
+}
+
+.icon-1104:before {
+  content: "\e9b2";
+}
+
+.icon-yuedu:before {
+  content: "\e810";
+}
+
+.icon-quanzi:before {
+  content: "\e60a";
+}
+
+.icon-ios:before {
+  content: "\e626";
+}
+
+.icon-daimafill:before {
+  content: "\e870";
+}
+
+.icon-tuijianquanzi:before {
+  content: "\e7c6";
 }
 
 .icon-juejin:before {
@@ -32,4 +204,3 @@
 .icon-dianpu:before {
   content: "\e61e";
 }
-

@@ -28,9 +28,12 @@
         <a href="">APP</a>
         <a href="">插件</a>
       </div>
-      <input type="text">
-      <div class="Creator">创作者中心</div>
-      <div class="VIP">会员</div>
+      <div class="input">
+        <input type="text" placeholder="探索稀土掘金">
+        <span class=" magnifier iconfont icon-Magnifier"></span>
+      </div>
+      <div class="Creator">创作者中心<span class="iconfont icon-sanjiaoxing"></span></div>
+      <div class="VIP"><span class="iconfont icon-huiyuan"></span>会员</div>
       <div class="log_register">
         <a href="">登录</a>
         <a href="">注册</a>
@@ -39,11 +42,11 @@
     <div class="content">
       <div class="side-navigator">
         <ul>
-          <li><a href="#">最新</a></li>
-          <li><a href="#">热门</a></li>
-          <li><a href="#">关注</a></li>
-          <li><a href="#">我的圈子</a></li>
-          <li><a href="#">推荐圈子</a></li>
+          <li class="active common"><span class="iconfont icon-zuixingengxin"></span><a href="#">最新</a></li>
+          <li class="common"><span class="iconfont icon-remen"></span><a href="#">热门</a></li>
+          <li class="common"><span class="iconfont icon-guanzhu"></span><a href="#">关注</a></li>
+          <li class="common"><span class="iconfont icon-huati"></span><a href="#">我的圈子</a></li>
+          <li id="recommended"><span class="iconfont icon-tuijianquanzi "></span><a href="#">推荐圈子</a></li>
           <ul class="recommended">
             <li><a href="#">AiCoding交流</a></li>
             <li><a href="#">大模型生态圈</a></li>
@@ -65,19 +68,44 @@
               <span>/1000</span>
             </div>
             <div class="circle">
-              <span>请选择圈子</span>
+              <span class="iconfont icon-biaoqing"></span>
+              <span>大模型生态圈></span>
             </div>
           </div>
           <div class="footer">
             <div class="add">
-              <span>表情</span>
-              <span>图片</span>
-              <span>链接</span>
-              <span>话题</span>
-              <span>代码</span>
+              <div class="emoji">
+                <span class="iconfont icon-biaoqing"></span>
+                <span>表情</span>
+              </div>
+              <div class="picture">
+                <span class="iconfont icon-tupian"></span>
+                <span>图片</span>
+              </div>
+              <div class="link">
+                <span class="iconfont icon-lianjie"></span>
+                <span>链接</span>
+              </div>
+              <div class="topics">
+                <span class="iconfont icon-huati"></span>
+                <span>话题</span>
+              </div>
+              <div class="code">
+                <span class="iconfont icon-_qianduankaifa"></span>
+                <span>代码</span>
+              </div>
             </div>
             <button>发布</button>
           </div>
+        </div>
+        <div class="nav">
+          <ul>
+            <li class="active">热门</li>
+            <li>最新</li>
+            <li>精选</li>
+            <li>行业资讯</li>
+            <li>Prompt精选</li>
+          </ul>
         </div>
         <div class="comments">
           <ul>
@@ -118,6 +146,128 @@
                     <div class="liker_3" style="z-index: auto;"></div>
                   </div>
                   <div class="lable">赞过</div>
+                </div>
+              </div>
+              <div class="footer">
+                <div class="share_footer">
+                  <span class="iconfont icon-share-s"></span>
+                  <span>分享</span>
+                </div>
+                <div class="comment">
+                  <span class="iconfont icon-pinglun"></span>
+                  <span>999</span>
+                </div>
+                <div class="comment">
+                  <span class="iconfont icon-icon"></span>
+                  <span>100</span>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="user-header">
+                <div class="avatar">
+                  <a href=""></a>
+                </div>
+                <div class="information">
+                  <div class="username">
+                    skkk0314
+                  </div>
+                  <div class="detail">
+                    <div class="career">
+                      高等嵌入式开发工程师
+                    </div>
+                    <div class="interval">
+                      ·
+                    </div>
+                    <div class="time">
+                      两分钟前
+                    </div>
+                  </div>
+                </div>
+                <div class="more">
+                  ...
+                </div>
+              </div>
+              <div class="view">
+                国庆快乐，谷民蛋的兄弟们
+              </div>
+              <div class="like">
+                <div style="opacity: 0">1</div>
+                <div class="liker">
+                  <div class="list">
+                    <div class="liker_1" style="z-index: auto;"></div>
+                    <div class="liker_2" style="z-index: auto;"></div>
+                    <div class="liker_3" style="z-index: auto;"></div>
+                  </div>
+                  <div class="lable">赞过</div>
+                </div>
+              </div>
+              <div class="footer">
+                <div class="share_footer">
+                  <span class="iconfont icon-share-s"></span>
+                  <span>分享</span>
+                </div>
+                <div class="comment">
+                  <span class="iconfont icon-pinglun"></span>
+                  <span>999</span>
+                </div>
+                <div class="comment">
+                  <span class="iconfont icon-icon"></span>
+                  <span>100</span>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="user-header">
+                <div class="avatar">
+                  <a href=""></a>
+                </div>
+                <div class="information">
+                  <div class="username">
+                    skkk0314
+                  </div>
+                  <div class="detail">
+                    <div class="career">
+                      高等嵌入式开发工程师
+                    </div>
+                    <div class="interval">
+                      ·
+                    </div>
+                    <div class="time">
+                      两分钟前
+                    </div>
+                  </div>
+                </div>
+                <div class="more">
+                  ...
+                </div>
+              </div>
+              <div class="view">
+                国庆快乐，谷民蛋的兄弟们
+              </div>
+              <div class="like">
+                <div style="opacity: 0">1</div>
+                <div class="liker">
+                  <div class="list">
+                    <div class="liker_1" style="z-index: auto;"></div>
+                    <div class="liker_2" style="z-index: auto;"></div>
+                    <div class="liker_3" style="z-index: auto;"></div>
+                  </div>
+                  <div class="lable">赞过</div>
+                </div>
+              </div>
+              <div class="footer">
+                <div class="share_footer">
+                  <span class="iconfont icon-share-s"></span>
+                  <span>分享</span>
+                </div>
+                <div class="comment">
+                  <span class="iconfont icon-pinglun"></span>
+                  <span>999</span>
+                </div>
+                <div class="comment">
+                  <span class="iconfont icon-icon"></span>
+                  <span>100</span>
                 </div>
               </div>
             </li>
@@ -236,22 +386,24 @@
             <ul>
               <li>
                 <div class="left">
-                  <span>荐</span>
+                  <span class="iconfont icon-tuijianwei"></span>
                   <a href="">#每日大赛#</a>
                 </div>
                 <div class="right hotdata">100m</div>
               </li>
               <li>
                 <div class="left">
-                  <span>荐</span>
+                  <span class="iconfont icon-tuijianwei"></span>
                   <a href="">#金石换新程#</a>
                 </div>
                 <div class="right hotdata">2.5m</div>
               </li>
               <li>
                 <div class="left">
-                  <span>荐</span>
-                  <a href="">#今天看什么#</a>
+                  <div>
+                    <span class="iconfont icon-tuijianwei"></span>
+                    <a href="">#今天看什么#</a>
+                  </div>
                 </div>
                 <div class="right hotdata">2.5m</div>
               </li>
@@ -262,10 +414,11 @@
           </div>
         </div>
         <div class="howToPlay block">
-          <div>图</div>
-          <div>玩转沸点</div>
+          <div>如何玩转沸点</div>
         </div>
       </div>
+      <script src="../Js/main.js"></script>
+      <script src="../Js/hot.js"></script>
 </body>
 
 </html>

@@ -27,10 +27,13 @@
 
 .label_course span {
   display: inline-block;
-  width: 60px;
+  width: 55px;
 }
 
+
+
 .label_course .list {
+  padding-top: 0px;
   flex: 1;
   margin-left: 10px;
   width: 100%;
@@ -38,13 +41,29 @@
   justify-content: space-between;
 }
 
+.nav .label_course:first-of-type .list {
+  padding-top: 5px;
+}
+
+
+.label_course .list .labels .active {
+  background-color: #f2f3f5;
+  color: black;
+}
+
 .label_course .list .labels {
   flex: 1;
 }
 
 .label_course .list .labels a {
+  border: 1px solid #f2f3f5;
   margin-right: 5px;
-  border: 1px solid gainsboro;
+  border-radius: 5px;
+  margin-bottom: 5px;
+}
+
+.label_course .list .labels a:hover {
+  color: black;
 }
 
 .label_course .list .labels.types a {
@@ -54,10 +73,18 @@
 .choicebox {
   border-top: 1px solid black;
   margin: 10px 15px;
-  padding-top: 5px;
+  padding-top: 15px;
   display: flex;
   flex: 1;
   justify-content: space-between;
+}
+
+.choicebox div a {
+  margin-right: 10px;
+}
+
+.choicebox div .active {
+  color: #4180ff;
 }
 
 .booksList li {
@@ -100,15 +127,52 @@
 
 .information .author {
   display: flex;
+  align-items: center;
 }
+
 
 .author div,
 .other div {
+  display: flex;
   margin-right: 5px;
+  align-items: center;
 }
 
 .information .other {
+  height: 30px;
   display: flex;
+  color: #aaafba;
+  margin-bottom: 0px;
+}
+
+.information .other .price {
+  display: flex;
+}
+
+.information .other .free span {
+  color: #4180ff;
+}
+
+.information .other .progress {
+  margin-left: 5px;
+  display: flex
+}
+
+.information .other .price .price_now {
+  color: red;
+  font-size: 20px;
+}
+
+.information .other .price .price_used {
+  text-decoration: line-through;
+}
+
+.information .discount {
+  padding-left: 10px;
+  width: 20%;
+  background: linear-gradient(to right, #ff8888, #ffffff);
+  color: red;
+  border-radius: 10px;
 }
 
 .course-center,
@@ -117,6 +181,26 @@
   height: 80px;
   line-height: 80px;
   padding-left: 20px;
+}
+
+.promotion-center .text {
+  height: 80px;
+}
+
+.promotion-center .text div {
+  display: flex;
+  align-items: center;
+  height: 40px;
+}
+
+.promotion-center .text .tuiguang {
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.promotion-center .text .install {
+  font-size: 14px;
+  color: #aaafba;
 }
 
 .ad {
@@ -150,21 +234,32 @@
   margin-top: 5px;
   width: 180px;
   height: 80px;
-  object-fit: contain; 
+  object-fit: contain;
   object-position: center;
 }
 
-.add{
+.add {
   padding: 10px;
   display: flex;
 }
 
 .add .advice,
-.add .beAuthor{
+.add .beAuthor {
   flex: 1;
   text-align: center;
 }
 
-.add .advice{
-  border-left: 1px solid black;
+.add .advice {
+  border-left: 2px solid #f2f3f5;
+}
+
+.beAuthor .text,
+.advice .text {
+  color: #aaafba;
+}
+
+.beAuthor:hover,
+.advice:hover {
+  background-color: #f2f3f5;
+  cursor: pointer;
 }
