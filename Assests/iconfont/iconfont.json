@@ -6,6 +6,27 @@
   "description": "",
   "glyphs": [
     {
+      "icon_id": "5303008",
+      "name": "更多",
+      "font_class": "gengduo",
+      "unicode": "e647",
+      "unicode_decimal": 58951
+    },
+    {
+      "icon_id": "5387616",
+      "name": "置顶",
+      "font_class": "zhiding",
+      "unicode": "eb16",
+      "unicode_decimal": 60182
+    },
+    {
+      "icon_id": "25649953",
+      "name": "closed loop",
+      "font_class": "a-closedloop",
+      "unicode": "e70a",
+      "unicode_decimal": 59146
+    },
+    {
       "icon_id": "5802479",
       "name": "放大镜",
       "font_class": "Magnifier",

@@ -46,6 +46,14 @@
   color: #1e80ff;
 }
 
+.articlelist .Follow {
+  display: block;
+  height: 200px;
+  line-height: 200px;
+  font-size: 50px;
+  padding-left: 150px;
+}
+
 .articlelist li {
   border-bottom: 0.5px solid #eee;
   height: 100px;
@@ -90,6 +98,13 @@
   color: #8a919f;
 }
 
+.articlelist .textcontent .abstract {
+  width: 670px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
 .articlelist .textcontent .about {
   display: flex;
 }
@@ -105,7 +120,7 @@
   align-items: center;
 }
 
-.articlelist .textcontent .about .time{
+.articlelist .textcontent .about .time {
   margin-left: 10px;
   padding-left: 10px;
   border-left: 1px solid gray;
@@ -128,6 +143,7 @@
 .articlelist li img {
   width: 80px;
   height: 80px;
+  flex-shrink: 0
 }
 
 .side-right .check-in {
@@ -174,12 +190,16 @@
   white-space: nowrap;
 }
 
+.side-right .block .switch .icon-huanyihuan{
+  margin-right: 5px;
+}
+
 .hotNews .list a {
   font-size: 13px;
 }
 
 .hotNews .list li,
-.authorRank .list li a{
+.authorRank .list li a {
   height: 40px;
   display: flex;
   justify-content: space-between;
@@ -190,6 +210,25 @@
 .authorRank .list ul,
 .articleRank .list ul {
   padding-top: 10px;
+}
+/* 
+.articleRank .list .li{
+  width: 230px;
+  display: flex;
+}
+
+.articleRank .list li a {
+  white-space: nowrap;
+  overflow: hidden;  
+  text-overflow: ellipsis;
+  display: block; 
+} */
+
+.articleRank .list li a{
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: block;
 }
 
 .authorRank .list .right {
@@ -240,10 +279,10 @@
 
 
 .detali li,
-.detali li a{
+.detali li a {
   color: #8a919f;
 }
 
-.detali li div{
+.detali li div {
   margin-bottom: 10px;
 }

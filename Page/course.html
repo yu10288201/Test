@@ -46,35 +46,38 @@
             <span>课程：</span>
             <div class="list">
               <div class="labels courses">
-                <a href="" class="type active">掘金小册</a>
-                <a href="" class="type">字节内部课</a>
+                <a href="" class="type active" data-course="0">掘金小册</a>
+                <a href="" class="type" data-course="1">字节内部课</a>
               </div>
-              <div class="icon"><span class="iconfont icon-Magnifier"></span></div>
+              <div class="icon">
+                <input type="text" placeholder="请搜索课程">
+                <span class="iconfont icon-Magnifier"></span>
+              </div>
             </div>
           </div>
-          <div class="label_course">
+          <div class="label_course">  
             <span>分类：</span>
             <div class="list">
               <div class="labels types">
-                <a href="" class="type active">全部</a>
-                <a href="" class="type">后端</a>
-                <a href="" class="type">前端</a>
-                <a href="" class="type">Android</a>
-                <a href="" class="type">iOS</a>
-                <a href="" class="type">人工智能</a>
-                <a href="" class="type">开发工具</a>
-                <a href="" class="type">代码人生</a>
-                <a href="" class="type">阅读</a>
+                <a id="all" href="" class="type active">全部</a>
+                <a id="backend" href="" class="type">后端</a>
+                <a id="frontend" href="" class="type">前端</a>
+                <a id="Android" href="" class="type">Android</a>
+                <a id="iOS" href="" class="type">iOS</a>
+                <a id="AI" href="" class="type">人工智能</a>
+                <a id="devTools" href="" class="type">开发工具</a>
+                <a id="codeLife" href="" class="type">代码人生</a>
+                <a id="read" href="" class="type">阅读</a>
               </div>
             </div>
           </div>
         </div>
         <div class="choicebox">
           <div class="choices">
-            <a class="active" href="">全部</a>
-            <a href="">最新</a>
-            <a href="">热销</a>
-            <a href="">价格</a>
+            <a class="active all" href="">全部</a>
+            <a class="new" href="">最新</a>
+            <a class="hot" href="">热销</a>
+            <a class="price" href="">价格</a>
           </div>
           <div class="onlyVIP">
             <input type="checkbox">只看VIP课程
@@ -96,7 +99,7 @@
                       <div class="name">
                         frenkie
                       </div>
-                      <div class="levle">Lv10</div>
+                      <div class="level">Lv10</div>
                       <div class="career">
                         football player
                       </div>
@@ -196,8 +199,45 @@
         </div>
       </div>
     </div>
+  </div>
+    <div class="float">
+    <div class="advice">
+      <a href="./advice.html">
+        <span class="iconfont icon-shuxin"></span>
+      </a>
+    </div>
+    <div class="more">
+      <a href="">
+        <span class="iconfont icon-gengduo"></span>
+      </a>
+      <div class="morelist">
+        <div class="app">下载APP</div>
+        <div class="wechat">微信公众号</div>
+        <div class="weibo">
+          <a href="https://weibo.com/xitucircle">新浪微博</a>
+        </div>
+      </div>
+      <div class="appcode">
+        <div class="code">
+          <img src="../Assests/picture/code.jpg" alt="">
+        </div>
+        <div class="txt">下载APP</div>
+      </div>
+      <div class="wechatcode">
+        <div class="code">
+          <img src="../Assests/picture/code.jpg" alt="">
+        </div>
+        <div class="txt">微信扫一扫</div>
+      </div>
+    </div>
+    <div class="toTop">
+      <a href="">
+        <span class="iconfont icon-zhiding"></span>
+      </a>
+    </div>
+  </div>
     <script src="../Js/main.js"></script>
-    <script src="../Js/course.js"></script>
+    <script type="module" src="../Js/course.js"></script>
 </body>
 
 </html>

@@ -173,9 +173,23 @@
 }
 
 .comments .like {
+  padding-left: 60px;
+  margin-top: 5px;
   display: flex;
   justify-content: space-between;
   margin-bottom: 5px;
+}
+
+.comments .like .type{
+  height: 30px;
+  color: #1e80ff;
+  padding: 5px 10px;
+  background-color: #eaf2ff;
+  border-radius: 15px;
+}
+
+.comments .like .type .iconfont{
+  font-size: 20px;
 }
 
 .comments .liker {

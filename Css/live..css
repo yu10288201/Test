@@ -4,6 +4,7 @@
   padding: 0 300px;
 }
 
+
 .watch {
   margin-bottom: 15px;
   flex: 1;
@@ -11,7 +12,9 @@
   justify-content: space-between;
 }
 
-
+.icon-remen {
+  color: red;
+}
 
 .window .head {
   padding: 0 15px;
@@ -20,6 +23,7 @@
   margin-bottom: 5px;
   display: flex;
   background-color: white;
+  border-radius: 5px
 }
 
 .window .head_left {
@@ -36,10 +40,32 @@
   line-height: 40px;
   color: #aaafba;
   display: flex;
+  align-items: center;
 }
 
 .window .head_right .share {
   margin-left: 10px;
+  margin-right: 15px;
+}
+
+.window .head_right .share a,
+.window .head_right .poster a,
+.window .head_left .hot .hotnum {
+  color: #6f7680;
+}
+
+.window .head_right .foretell a {
+  background-color: #1e80ff;
+  color: white;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  border-radius: 5px;
+  padding: 5px;
+}
+
+.window .player{
+  border-radius: 5px;
 }
 
 .window .player video {
@@ -76,6 +102,24 @@
   overflow: hidden;
   flex: 1;
   box-sizing: border-box;
+  position: relative;
+}
+
+.right .videolist .item::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0));
+  /* 从黑色半透明到透明的线性渐变 */
+  pointer-events: none;
+}
+
+.right .videolist .active::after,
+.right .videolist .item:hover::after {
+  display: none;
 }
 
 .right .videolist .item a {
@@ -92,10 +136,25 @@
   object-fit: cover;
 }
 
+.right .videolist .active {
+  border: 2px solid #1e80ff;
+}
+
+.right .videolist .re {
+  position: absolute;
+  color: white;
+  top: 5%;
+  left: 70%;
+  background-color: #1e80ff;
+  border-radius: 10px;
+  padding: 5px;
+}
+
 .livelist {
   background-color: white;
   margin: 10px 300px;
   padding: 0 15px;
+  border-radius: 5px;
 }
 
 .livelist .title {
@@ -164,8 +223,11 @@
   position: absolute;
   top: 5%;
   left: 7%;
-  background-color: skyblue;
+  background-color: #1e80ff;
   border-radius: 10px;
+  color: white;
+  padding: 5px;
+  z-index: 2;
 }
 
 .imgcontainer {
@@ -176,6 +238,12 @@
   background-size: cover;
   background-repeat: no-repeat;
   margin-bottom: 8px;
+  transition: transform 0.6s ease;
+  transform-origin: center;
+}
+
+.liveitem .imgcontainer:hover {
+  transform: scale(1.02); /* 放大到原来的1.05倍（可根据需要调整数值） */
 }
 
 

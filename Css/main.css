@@ -220,3 +220,101 @@ a {
   height: 50px;
   line-height: 50px;
 }
+
+.float {
+  padding-top: 10px;
+  position: fixed;
+  width: 50px;
+  bottom: 20px;
+  right: 40px;
+}
+
+.float .more {
+  position: relative;
+}
+
+.float .more:hover .morelist {
+  display: block;
+}
+
+.float a {
+  background-color: white;
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.float .more .morelist {
+  background-color: white;
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  width: 100px;
+  left: -200%;
+  top: -200%;
+  border-radius: 0;
+  color: #51577b;
+  display: none;
+}
+
+.float .more .morelist div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 50px;
+}
+
+.float .more .morelist a:hover,
+.float .more .morelist div:hover {
+  background-color: #eaf2ff;
+}
+
+.float .more .morelist a {
+  background-color: none;
+  flex: 1;
+  border-radius: 0;
+  margin-bottom: 0;
+  color: #51577b;
+}
+
+.float .toTop {
+  display: none;
+}
+
+.more .wechatcode,
+.more .appcode {
+  background-color: white;
+  height: 150px;
+  width: 120px;
+  position: absolute;
+  left: -470%;
+  bottom: 0%;
+  display: none;
+}
+
+.more .wechatcode .code,
+.more .appcode .code {
+  padding: 10px;
+  width: 100%;
+  height: 100px;
+  margin-bottom: 10px;
+}
+
+.more .wechatcode img,
+.more .appcode img {
+  width: 100%;
+  height: 100%;
+}
+
+.more .wechatcode .txt,
+.more .appcode .txt {
+  color: #51577b;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

@@ -1,9 +1,8 @@
 @font-face {
-  font-family: "iconfont";
-  /* Project id 4976299 */
-  src: url('iconfont.woff2?t=1759416353565') format('woff2'),
-    url('iconfont.woff?t=1759416353565') format('woff'),
-    url('iconfont.ttf?t=1759416353565') format('truetype');
+  font-family: "iconfont"; /* Project id 4976299 */
+  src: url('iconfont.woff2?t=1759472916893') format('woff2'),
+       url('iconfont.woff?t=1759472916893') format('woff'),
+       url('iconfont.ttf?t=1759472916893') format('truetype');
 }
 
 .iconfont {
@@ -12,6 +11,20 @@
   font-style: normal;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-gengduo:before {
+  content: "\e647";
+  font-size: 50.5px;
+}
+
+.icon-zhiding:before {
+  content: "\eb16";
+  font-size: 50.5px;
+}
+
+.icon-a-closedloop:before {
+  content: "\e70a";
 }
 
 .icon-Magnifier:before {
@@ -113,6 +126,8 @@
 
 .icon-zhibo:before {
   content: "\e63b";
+  font-size: 25px;
+  margin-right: 5px;
 }
 
 .icon-_qianduankaifa:before {
@@ -204,3 +219,4 @@
 .icon-dianpu:before {
   content: "\e61e";
 }
+
