@@ -89,7 +89,7 @@
 ```
 ## 3. 本地运行方式
 	 - 其中活动页面的日历插件需要先执行npm install命令安装依赖。
-   - 使用 VSCode 的 Live Server 插件，右键 `index.html` 选择 “Open with Live Server”。
+   - 使用 VSCode 的 Live Server 插件，右键 `Page.index.html` 选择 “Open with Live Server”。
 ## 仓库地址
 > https://github.com/yu10288201/Test.git
 
