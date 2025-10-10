@@ -11,6 +11,69 @@
 </head>
 
 <body>
+  <div class="page-modal">
+    <div class="modal-header">
+      <h3>新页面窗口</h3>
+      <button class="close-btn">×</button>
+    </div>
+    <div class="modal-body">
+      <iframe id="page-iframe" frameborder="0"></iframe>
+    </div>
+  </div>
+  <div class="modal-mask">
+  </div>
+  <div class="modal-container">
+    <div class="modal-content">
+      <div class="top">
+        <span>登录掘金畅享更多权益</span>
+        <span class="modal-close">×</span>
+      </div>
+      <div class="middle">
+        <div class="left">
+          <div class="title">验证码登录/注册</div>
+          <div class="info">
+            <div class="phone">
+              <input class="active" type="text" placeholder="请输入手机号">
+            </div>
+            <div class="password">
+              <input type="password" placeholder="请输入验证码">
+              <span>获取验证码</span>
+            </div>
+          </div>
+          <button>登录/注册</button>
+          <div class="middle_bottom">
+            <div class="otherway">
+              <span>其他登录:</span>
+              <div class="pic">
+                <span class="pic wx"><img src="../Assests/picture/wx.webp" alt=""></span>
+                <span class="pic wb"><img src="../Assests/picture/wb.webp" ` alt=""></span>
+                <span class="pic github"><img src="../Assests/picture/github.jpg" alt=""></span>
+              </div>
+            </div>
+            <div class="switchLog">
+              <span>密码登录</span>
+            </div>
+          </div>
+        </div>
+        <div class="right">
+          <div class="right_top">
+            <h4>扫码登录</h4>
+            <span>（6.4.1及以上版本支持）</span>
+          </div>
+          <div class="codeimg">
+            <img src="../Assests/picture/code.jpg" alt="">
+          </div>
+          <div class="right_bottom">
+            <div>打开 <span>稀土掘金APP</span></div>
+            <div>点击"我-左上角扫一扫"登录</div>
+          </div>
+        </div>
+      </div>
+      <div class="bottom">
+        注册登录即表示同意 <span>用户协议</span> 和 <span>隐私政策</span>
+      </div>
+    </div>
+  </div>
   <div class="container">
     <div class="header">
       <div class="header-logo">
@@ -24,7 +87,7 @@
         <a href="./course.html">课程</a>
         <a href="./live.html">直播</a>
         <a href="./events.html">活动</a>
-        <a href="">AI刷题</a>
+        <a href="./practice.html">AI刷题</a>
         <a href="">APP</a>
         <a href="">插件</a>
       </div>
@@ -43,15 +106,15 @@
       <div class="side-navigator">
         <ul>
           <li class="Follow"><span class="iconfont icon-guanzhu"></span><a href="#">关注</a></li>
-          <li class="active all"><span class="iconfont icon-zonghe"></span><a href="#">综合</a></li>
-          <li class="Backend"><span class="iconfont icon-houduankaifa"></span><a href="#">后端</a></li>
-          <li class="Frontend"><span class="iconfont icon-_qianduankaifa"></span><a href="#">前端</a></li>
-          <li class="Android"><span class="iconfont icon-android"></span><a href="#">Andoid</a></li>
-          <li class="iOS"><span class="iconfont icon-ios"></span><a href="#">iOS</a></li>
-          <li class="AI"><span class="iconfont icon-rengongzhineng"></span><a href="#">人工智能</a></li>
-          <li class="DevTools"><span class="iconfont icon-kaifagongju"></span><a href="#">开发工具</a></li>
-          <li class="Code"><span class="iconfont icon-daima"></span><a href="#">代码人生</a></li>
-          <li class="Read"><span class="iconfont icon-yuedu"></span><a href="#">阅读</a></li>
+          <li class=" active all"><span class="iconfont icon-zonghe"></span><a href="#">综合</a></li>
+          <li class=" special Backend"><span class="iconfont icon-houduankaifa"></span><a href="#">后端</a></li>
+          <li class=" special Frontend"><span class="iconfont icon-_qianduankaifa"></span><a href="#">前端</a></li>
+          <li class=" special Android"><span class="iconfont icon-android"></span><a href="#">Andoid</a></li>
+          <li class=" special iOS"><span class="iconfont icon-ios"></span><a href="#">iOS</a></li>
+          <li class=" special AI"><span class="iconfont icon-rengongzhineng"></span><a href="#">人工智能</a></li>
+          <li class=" special DevTools"><span class="iconfont icon-kaifagongju"></span><a href="#">开发工具</a></li>
+          <li class=" special Code"><span class="iconfont icon-daima"></span><a href="#">代码人生</a></li>
+          <li class=" special Read"><span class="iconfont icon-yuedu"></span><a href="#">阅读</a></li>
           <li class="Rank"><span class="iconfont icon-paihangbang"></span><a href="#">排行榜</a></li>
         </ul>
       </div>
@@ -64,50 +127,6 @@
         </div>
         <div class="articlelist">
           <ul>
-            <li>
-              <a href="">
-                <div class="textcontent">
-                  <div class="title">保研成功上岸</div>
-                  <div class="abstract">哈哈，拿下了！</div>
-                  <div class="entryfooter">
-                    <div class="about">
-                      <span>锴爷</span>
-                      <span class="time">2天前</span>
-                      <div class="data">
-                        <span class="iconfont icon-yuedu"></span><span>999w+</span>
-                        <span class="iconfont icon-icon"></span><span>666w+</span>
-                      </div>
-                    </div>
-                    <div class="type">
-                      <a href="">电科大</a>
-                    </div>
-                  </div>
-                </div>
-                <img src="../Assests/picture/graywolf.png" alt="">
-              </a>
-            </li>
-            <li>
-              <a href="">
-                <div class="textcontent">
-                  <div class="title">保研成功上岸</div>
-                  <div class="abstract">哈哈，拿下了！</div>
-                  <div class="entryfooter">
-                    <div class="about">
-                      <span>锴爷</span>
-                      <span class="time">2天前</span>
-                      <div class="data">
-                        <span class="iconfont icon-yuedu"></span><span>999w+</span>
-                        <span class="iconfont icon-icon"></span><span>666w+</span>
-                      </div>
-                    </div>
-                    <div class="type">
-                      <a href="">电科大</a>
-                    </div>
-                  </div>
-                </div>
-                <img src="../Assests/picture/graywolf.png" alt="">
-              </a>
-            </li>
             <li>
               <a href="">
                 <div class="textcontent">
@@ -167,89 +186,12 @@
               <span class="iconfont icon-zuozhe"></span>
               <span>作者榜</span>
             </div>
+            <div class="switch">
+              <a href=""><span class="iconfont icon-huanyihuan"></span>换一换</a>
+            </div>
           </div>
           <div class="list">
             <ul>
-              <li>
-                <a href="">
-                  <div class="left">
-                    <div class="img">
-                      <img src="../Assests/picture/dr.jpg" alt="">
-                    </div>
-                    <div class="author">
-                      <div class="name">小董</div>
-                      <div class="information">优秀电气工程师</div>
-                    </div>
-                  </div>
-                  <div class="right">
-                    + 关注
-                  </div>
-                </a>
-              </li>
-              <li>
-                <a href="">
-                  <div class="left">
-                    <div class="img">
-                      <img src="../Assests/picture/ph.jpg" alt="">
-                    </div>
-                    <div class="author">
-                      <div class="name">兔兔</div>
-                      <div class="information">前端开发工程师</div>
-                    </div>
-                  </div>
-                  <div class="right">
-                    + 关注
-                  </div>
-                </a>
-              </li>
-              <li>
-                <a href="">
-                  <div class="left">
-                    <div class="img">
-                      <img src="../Assests/picture/zp.jpg" alt="">
-                    </div>
-                    <div class="author">
-                      <div class="name">zip</div>
-                      <div class="information">高颜值肌肉男</div>
-                    </div>
-                  </div>
-                  <div class="right">
-                    + 关注
-                  </div>
-                </a>
-              </li>
-              <li>
-                <a href="">
-                  <div class="left">
-                    <div class="img">
-                      <img src="../Assests/picture/lzs.jpg" alt="">
-                    </div>
-                    <div class="author">
-                      <div class="name">老人</div>
-                      <div class="information">淫魔</div>
-                    </div>
-                  </div>
-                  <div class="right">
-                    + 关注
-                  </div>
-                </a>
-              </li>
-              <li>
-                <a href="">
-                  <div class="left">
-                    <div class="img">
-                      <img src="../Assests/picture/yz.jpg" alt="">
-                    </div>
-                    <div class="author">
-                      <div class="name">影子</div>
-                      <div class="information">卓越嵌入式工程师</div>
-                    </div>
-                  </div>
-                  <div class="right">
-                    + 关注
-                  </div>
-                </a>
-              </li>
             </ul>
           </div>
           <div class="checkMore">
@@ -265,34 +207,6 @@
           </div>
           <div class="list">
             <ul>
-              <li>
-                <div class="left">
-                  <span class="iconfont icon-icon"></span>
-                  <a href="">#每日大赛#</a>
-                </div>
-                <div class="right hotdata">100m</div>
-              </li>
-              <li>
-                <div class="left">
-                  <span class="iconfont icon-icon"></span>
-                  <a href="">#科技前沿#</a>
-                </div>
-                <div class="right hotdata">2.3w</div>
-              </li>
-              <li>
-                <div class="left">
-                  <span class="iconfont icon-icon"></span>
-                  <a href="">#今天你运动了吗#</a>
-                </div>
-                <div class="right hotdata">65w</div>
-              </li>
-              <li>
-                <div class="left">
-                  <span class="iconfont icon-icon"></span>
-                  <a href="">#震惊！某公司体罚员工#</a>
-                </div>
-                <div class="right hotdata">6.3w</div>
-              </li>
             </ul>
           </div>
           <div class="checkMore">

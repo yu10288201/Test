@@ -1,15 +1,15 @@
-const Mock = require('mockjs');
-const fs = require('fs');
-const path = require('path');
+const Mock = require('mockjs')
+const fs = require('fs')
+const path = require('path')
 
 const careers = [
   '作家', '编辑', '教师', '工程师', '设计师',
   '医生', '律师', '程序员', '摄影师', '音乐家',
   'writer', 'editor', 'teacher', 'engineer', 'designer',
   'doctor', 'lawyer', 'programmer', 'photographer', 'musician'
-];
+]
 
-const types = ['frontend', 'backend', 'Android', 'iOS', 'AI', 'devTools', 'codeLife', 'read'];
+const types = ['frontend', 'backend', 'Android', 'iOS', 'AI', 'devTools', 'codeLife', 'read']
 
 const generateBookData = () => {
   const baseData = Mock.mock({
@@ -30,11 +30,11 @@ const generateBookData = () => {
       'course|1': [0, 1],
       'type': () => Mock.Random.pick(types)
     }]
-  }).list;
+  }).list
 
   return baseData.map(item => {
     if (Math.random() > 0.5) {
-      const priceNow = Mock.Random.integer(10, 500);
+      const priceNow = Mock.Random.integer(10, 500)
       return {
         ...item,
         vip: Mock.Random.pick([0, 1]),
@@ -43,7 +43,7 @@ const generateBookData = () => {
           priceNow,
           priceUsed: priceNow + Mock.Random.integer(5, 200)
         }
-      };
+      }
     } else {
       return {
         ...item,
@@ -52,15 +52,12 @@ const generateBookData = () => {
           isFree: true,
           priceNow: 0
         }
-      };
+      }
     }
-  });
-};
+  })
+}
+const bookData = generateBookData()
+const savePath = path.join('C:', 'Users', 'liu', 'Desktop', 'Test', 'Data', 'courseData', 'booksData.js')
+const content = `export const booksData = ${JSON.stringify(bookData, null, 2)}`
 
-const bookData = generateBookData();
-const savePath = path.join('C:', 'Users', 'liu', 'Desktop', 'Test', 'Data', 'courseData', 'booksData.js');
-const content = `export const booksData = ${JSON.stringify(bookData, null, 2)};`;
-
-fs.writeFileSync(savePath, content, 'utf8');
-console.log(`书籍模拟数据已生成，共${bookData.length}条`);
-console.log(`保存路径：${savePath}`);
+fs.writeFileSync(savePath, content, 'utf8')

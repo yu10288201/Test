@@ -1,11 +1,264 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
+  <link rel="stylesheet" href="../Css/main.css">
+  <link rel="stylesheet" href="../Css/Rank.css">
+  <link rel="stylesheet" href="../Assests/iconfont/iconfont.css">
 </head>
+
 <body>
-  <h1>Rank</h1>
+  <div class="page-modal">
+    <div class="modal-header">
+      <h3>新页面窗口</h3>
+      <button class="close-btn">×</button>
+    </div>
+    <div class="modal-body">
+      <iframe id="page-iframe" frameborder="0"></iframe>
+    </div>
+  </div>
+  <div class="modal-mask">
+  </div>
+  <div class="modal-container">
+    <div class="modal-content">
+      <div class="top">
+        <span>登录掘金畅享更多权益</span>
+        <span class="modal-close">×</span>
+      </div>
+      <div class="middle">
+        <div class="left">
+          <div class="title">验证码登录/注册</div>
+          <div class="info">
+            <div class="phone">
+              <input class="active" type="text" placeholder="请输入手机号">
+            </div>
+            <div class="password">
+              <input type="password" placeholder="请输入验证码">
+              <span>获取验证码</span>
+            </div>
+          </div>
+          <button>登录/注册</button>
+          <div class="middle_bottom">
+            <div class="otherway">
+              <span>其他登录:</span>
+              <div class="pic">
+                <span class="pic wx"><img src="../Assests/picture/wx.webp" alt=""></span>
+                <span class="pic wb"><img src="../Assests/picture/wb.webp" ` alt=""></span>
+                <span class="pic github"><img src="../Assests/picture/github.jpg" alt=""></span>
+              </div>
+            </div>
+            <div class="switchLog">
+              <span>密码登录</span>
+            </div>
+          </div>
+        </div>
+        <div class="right">
+          <div class="right_top">
+            <h4>扫码登录</h4>
+            <span>（6.4.1及以上版本支持）</span>
+          </div>
+          <div class="codeimg">
+            <img src="../Assests/picture/code.jpg" alt="">
+          </div>
+          <div class="right_bottom">
+            <div>打开 <span>稀土掘金APP</span></div>
+            <div>点击"我-左上角扫一扫"登录</div>
+          </div>
+        </div>
+      </div>
+      <div class="bottom">
+        注册登录即表示同意 <span>用户协议</span> 和 <span>隐私政策</span>
+      </div>
+    </div>
+  </div>
+  <div class="header">
+    <div class="header-logo">
+      <span class="iconfont icon-juejin" style="color: #1e84ff;"></span>
+      <span>稀土掘金</span>
+    </div>
+    <div class="header-link">
+      <a href="./index.html">首页</a>
+      <a href="">AI Coding</a>
+      <a href="./hot.html">沸点</a>
+      <a href="./course.html">课程</a>
+      <a href="./live.html">直播</a>
+      <a href="./events.html">活动</a>
+      <a href="./practice.html">AI刷题</a>
+      <a href="">APP</a>
+      <a href="">插件</a>
+    </div>
+    <div class="input">
+      <input type="text" placeholder="探索稀土掘金">
+      <span class=" magnifier iconfont icon-Magnifier"></span>
+    </div>
+    <div class="Creator">创作者中心<span class="iconfont icon-sanjiaoxing"></span></div>
+    <div class="VIP"><span class="iconfont icon-huiyuan"></span>会员</div>
+    <div class="log_register">
+      <a href="">登录</a>
+      <a href="">注册</a>
+    </div>
+  </div>
+  <div class="content">
+    <div class="title">
+      <h1>掘金热榜</h1>
+      <span>HOT</span>
+    </div>
+    <div class="middle">
+      <div class="left">
+        <div class="dropdown-item  nav">
+          <div class="dropdown-header nav_head article active">
+            <span class="iconfont icon-yuedu"></span>
+            <span>掘金文章榜</span>
+            <span class="iconfont icon-sanjiaoxing"></span>
+          </div>
+          <div class="dropdown-content">
+            <ul>
+              <li class="active all">综合</li>
+              <li class="Backend">后端</li>
+              <li class="Frontend">前端</li>
+              <li class="Android">Android</li>
+              <li class="iOS">iOS</li>
+              <li class="AI">人工智能</li>
+              <li class="DevTools">开发工具</li>
+              <li class="Code">代码人生</li>
+              <li class="Read">阅读</li>
+            </ul>
+          </div>
+        </div>
+        <div class="specific  nav">
+          <div class="nav_head article">
+            <span class="iconfont icon-remen"></span>
+            精选专栏榜
+          </div>
+        </div>
+        <div class="recommended  nav">
+          <div class="nav_head article">
+            <span class="iconfont icon-1104"></span>
+            推荐收藏集
+          </div>
+          <div class="dropdown-content">
+          </div>
+        </div>
+        <div class="dropdown-item nav ">
+          <div class="nav_head author dropdown-header">
+            <span class="iconfont icon-zuozhe"></span>
+            优质作者榜
+            <span class="iconfont icon-sanjiaoxing"></span>
+          </div>
+          <div class="dropdown-content">
+            <ul>
+              <li class="Backend">后端</li>
+              <li class="Frontend">前端</li>
+              <li class="Android">Android</li>
+              <li class="iOS">iOS</li>
+              <li class="AI">人工智能</li>
+              <li class="DevTools">开发工具</li>
+              <li class="Code">代码人生</li>
+              <li class="Read">阅读</li>
+            </ul>
+          </div>
+        </div>
+        <div class="dropdown-item nav  collect">
+          <div class="dropdown-header article nav_head">
+            <span class="iconfont icon-daima"></span>
+            文章收藏榜
+            <span class="iconfont icon-sanjiaoxing"></span>
+          </div>
+          <div class="dropdown-content">
+            <ul>
+              <li class="all">综合</li>
+              <li class="Backend">后端</li>
+              <li class="Frontend">前端</li>
+              <li class="Android">Android</li>
+              <li class="iOS">iOS</li>
+              <li class="AI">人工智能</li>
+              <li class="DevTools">开发工具</li>
+              <li class="Code">代码人生</li>
+              <li class="Read">阅读</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="right">
+        <div class="right_top">
+          <span>掘金文章榜</span>
+        </div>
+        <div class="list">
+          <ul>
+            <li>
+              <div class="left">
+                <div class="info">
+                  <div class="num">
+                    1
+                  </div>
+                  <div class="item">
+                    <div class="item_head">
+                      程序员副业
+                    </div>
+                    <div class="author">
+                      <img src="../Assests/picture/dr.jpg" alt="">
+                      <span class="authorName">sk</span>
+                      <span class="watch">2300浏览</span>
+                      <span class="interact">18互动</span>
+                      <span class="collect">16收藏</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="hot">
+                  456热度
+                </div>
+              </div>
+              <div class="right_btn">
+                <button>收藏</button>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+  <div class="float">
+    <div class="advice">
+      <a href="./advice.html">
+        <span class="iconfont icon-shuxin"></span>
+      </a>
+    </div>
+    <div class="more">
+      <a href="">
+        <span class="iconfont icon-gengduo"></span>
+      </a>
+      <div class="morelist">
+        <div class="app">下载APP</div>
+        <div class="wechat">微信公众号</div>
+        <div class="weibo">
+          <a href="https://weibo.com/xitucircle">新浪微博</a>
+        </div>
+      </div>
+      <div class="appcode">
+        <div class="code">
+          <img src="../Assests/picture/code.jpg" alt="">
+        </div>
+        <div class="txt">下载APP</div>
+      </div>
+      <div class="wechatcode">
+        <div class="code">
+          <img src="../Assests/picture/code.jpg" alt="">
+        </div>
+        <div class="txt">微信扫一扫</div>
+      </div>
+    </div>
+    <div class="toTop">
+      <a href="">
+        <span class="iconfont icon-zhiding"></span>
+      </a>
+    </div>
+  </div>
+  <script src="../Js/main.js"></script>
+  <script type="module" src="../Js/Rank.js"></script>
 </body>
+
 </html>

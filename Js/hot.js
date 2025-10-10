@@ -2,6 +2,9 @@ import { commentsData } from "../Data/hotData/commentsData.js"
 import { hotnewsData } from "../Data/hotData/hotnewsData.js"
 
 document.addEventListener('DOMContentLoaded', () => {
+  let iscommon = true
+  let txt = null
+  const circle = document.querySelector('.share .mycomment .circle .txt')
   const navs = document.querySelectorAll('.nav li')
   navs.forEach(nav => {
     nav.addEventListener('click', () => {
@@ -11,23 +14,39 @@ document.addEventListener('DOMContentLoaded', () => {
     })
   })
 
-  const recommended = document.querySelector('#recommended')
-  const recommended_navs = document.querySelectorAll('.side-navigator .recommended li')
+  const recommended = document.querySelector('#recommended');
+  const recommended_navs = document.querySelectorAll('.side-navigator .recommended li');
+
   recommended_navs.forEach(nav => {
     nav.addEventListener('click', () => {
+      iscommon = false
+      txt = nav.textContent
+      document.querySelector('.side-navigator .recommended li.active')?.classList.remove('active')
+      nav.classList.add('active')
       if (!recommended.classList.contains('active')) {
         recommended.classList.add('active_sec')
       } else {
-        document.querySelector('.side-navigator .recommended li.active')?.classList.remove('active')
-        nav.classList.add('active')
         recommended.classList.remove('active')
       }
+      circle.textContent = iscommon ? '请选择圈子>' : txt
     })
   })
+
+  recommended.addEventListener('click', () => {
+    recommended_navs[0].click()
+  });
+
+  const mycomment = document.querySelector('.share .mycomment')
+  mycomment.addEventListener('click', (e) => {
+    e.preventDefault()
+    showModal()
+  })
+
 
   const commons = document.querySelectorAll('.common')
   commons.forEach(nav => {
     nav.addEventListener('click', () => {
+      iscommon = true
       recommended.classList.remove('active_sec')
       document.querySelectorAll('.side-navigator li').forEach(li => li.classList.remove('active'))
       nav.classList.add('active')
@@ -61,7 +80,6 @@ document.addEventListener('DOMContentLoaded', () => {
   function Render() {
     const active_nav = getActiveNav()
     if (!active_nav) return
-
     if (!active_nav.classList.contains('Zone')) {
       HideNav()
       if (active_nav.classList.contains('Newest') || active_nav.classList.contains('Hotest')) {
@@ -79,6 +97,7 @@ document.addEventListener('DOMContentLoaded', () => {
         })
       }
     }
+    circle.textContent = iscommon ? '请选择圈子>' : txt
   }
 
   function sortComments() {

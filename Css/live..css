@@ -16,6 +16,10 @@
   color: red;
 }
 
+.window {
+  width: 100%;
+}
+
 .window .head {
   padding: 0 15px;
   justify-content: space-between;
@@ -64,7 +68,7 @@
   padding: 5px;
 }
 
-.window .player{
+.window .player {
   border-radius: 5px;
 }
 
@@ -113,7 +117,6 @@
   width: 100%;
   height: 100%;
   background: linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0));
-  /* 从黑色半透明到透明的线性渐变 */
   pointer-events: none;
 }
 
@@ -243,7 +246,7 @@
 }
 
 .liveitem .imgcontainer:hover {
-  transform: scale(1.02); /* 放大到原来的1.05倍（可根据需要调整数值） */
+  transform: scale(1.02);
 }
 
 
@@ -255,4 +258,15 @@
   overflow: hidden;
   text-overflow: ellipsis;
   margin-bottom: 8px;
+}
+
+
+.middle .right {
+  height: 200px;
+  width: 280px;
+  background-color: white;
+}
+
+.middle .right .right_top {
+  font-size: 15px;
 }

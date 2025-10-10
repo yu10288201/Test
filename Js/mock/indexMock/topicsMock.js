@@ -1,6 +1,6 @@
-const Mock = require('mockjs');
-const fs = require('fs');
-const path = require('path');
+const Mock = require('mockjs')
+const fs = require('fs')
+const path = require('path')
 
 const generateRandomtopicsData = () => {
   const data = Mock.mock({
@@ -10,12 +10,11 @@ const generateRandomtopicsData = () => {
       'hotdata': () => `${Mock.Random.integer(10, 999)}m`,
     }]
   });
-  return data.list;
-};
+  return data.list
+}
 
-const topicsData = generateRandomtopicsData();
-const content = `export const topicsData = ${JSON.stringify(topicsData, null, 2)};`;
-const filePath = path.join('C:', 'Users', 'liu', 'Desktop', 'Test', 'Data', 'indexData', 'topicsData.js');
+const topicsData = generateRandomtopicsData()
+const content = `export const topicsData = ${JSON.stringify(topicsData, null, 2)};`
+const filePath = path.join('C:', 'Users', 'liu', 'Desktop', 'Test', 'Data', 'indexData', 'topicsData.js')
 
-fs.writeFileSync(filePath, content, 'utf8');
-console.log('30条随机话题数据已成功生成到:', filePath);
+fs.writeFileSync(filePath, content, 'utf8')

@@ -1,6 +1,6 @@
-const Mock = require('mockjs');
-const fs = require('fs');
-const path = require('path');
+const Mock = require('mockjs')
+const fs = require('fs')
+const path = require('path')
 
 const types = [
   'AICoding交流',
@@ -8,7 +8,7 @@ const types = [
   '服务端与架构',
   '前端开发圈',
   '今日新鲜事'
-];
+]
 
 const generateData = () => {
   return Mock.mock({
@@ -31,14 +31,12 @@ const generateData = () => {
       'commentCount': () => Mock.Random.integer(1, 999),
       'type': () => Mock.Random.pick(types)
     }]
-  }).list;
-};
+  }).list
+}
 
-const mockData = generateData();
-const savePath = path.join('C:', 'Users', 'liu', 'Desktop', 'Test', 'Data', 'hotData', 'commentsData.js');
-const content = `export const commentsData = ${JSON.stringify(mockData, null, 2)};`;
+const mockData = generateData()
+const savePath = path.join('C:', 'Users', 'liu', 'Desktop', 'Test', 'Data', 'hotData', 'commentsData.js')
+const content = `export const commentsData = ${JSON.stringify(mockData, null, 2)}`
 
-fs.writeFileSync(savePath, content, 'utf8');
+fs.writeFileSync(savePath, content, 'utf8')
 
-console.log(`模拟数据已生成，共${mockData.length}条`);
-console.log(`保存路径：${savePath}`);

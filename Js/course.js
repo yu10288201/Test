@@ -178,7 +178,7 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
           </a>
         </li>
-      `).join('');
+      `).join('')
       }
     }
   }

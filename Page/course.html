@@ -11,6 +11,69 @@
 </head>
 
 <body>
+  <div class="page-modal">
+    <div class="modal-header">
+      <h3>新页面窗口</h3>
+      <button class="close-btn">×</button>
+    </div>
+    <div class="modal-body">
+      <iframe id="page-iframe" frameborder="0"></iframe>
+    </div>
+  </div>
+  <div class="modal-mask">
+  </div>
+  <div class="modal-container">
+    <div class="modal-content">
+      <div class="top">
+        <span>登录掘金畅享更多权益</span>
+        <span class="modal-close">×</span>
+      </div>
+      <div class="middle">
+        <div class="left">
+          <div class="title">验证码登录/注册</div>
+          <div class="info">
+            <div class="phone">
+              <input class="active" type="text" placeholder="请输入手机号">
+            </div>
+            <div class="password">
+              <input type="password" placeholder="请输入验证码">
+              <span>获取验证码</span>
+            </div>
+          </div>
+          <button>登录/注册</button>
+          <div class="middle_bottom">
+            <div class="otherway">
+              <span>其他登录:</span>
+              <div class="pic">
+                <span class="pic wx"><img src="../Assests/picture/wx.webp" alt=""></span>
+                <span class="pic wb"><img src="../Assests/picture/wb.webp" ` alt=""></span>
+                <span class="pic github"><img src="../Assests/picture/github.jpg" alt=""></span>
+              </div>
+            </div>
+            <div class="switchLog">
+              <span>密码登录</span>
+            </div>
+          </div>
+        </div>
+        <div class="right">
+          <div class="right_top">
+            <h4>扫码登录</h4>
+            <span>（6.4.1及以上版本支持）</span>
+          </div>
+          <div class="codeimg">
+            <img src="../Assests/picture/code.jpg" alt="">
+          </div>
+          <div class="right_bottom">
+            <div>打开 <span>稀土掘金APP</span></div>
+            <div>点击"我-左上角扫一扫"登录</div>
+          </div>
+        </div>
+      </div>
+      <div class="bottom">
+        注册登录即表示同意 <span>用户协议</span> 和 <span>隐私政策</span>
+      </div>
+    </div>
+  </div>
   <div class="container">
     <div class="header">
       <div class="header-logo">
@@ -24,7 +87,7 @@
         <a href="./course.html">课程</a>
         <a href="./live.html">直播</a>
         <a href="./events.html">活动</a>
-        <a href="">AI刷题</a>
+        <a href="./practice.html">AI刷题</a>
         <a href="">APP</a>
         <a href="">插件</a>
       </div>
@@ -55,7 +118,7 @@
               </div>
             </div>
           </div>
-          <div class="label_course">  
+          <div class="label_course">
             <span>分类：</span>
             <div class="list">
               <div class="labels types">
@@ -85,76 +148,6 @@
         </div>
         <div class="booksList">
           <ul>
-            <li>
-              <a href="">
-                <div class="cover">1</div>
-                <div class="information">
-                  <h3>窥破天机</h2>
-                    <div class="text">智斗权谋指南底层翻身逻辑抖音同款成功励志底层翻身逻辑洞见人心人性 勘破人生至理智斗权谋指南底层翻身逻辑抖音同款成功励志底层翻身逻辑洞见人心人性
-                      勘破人生至理智斗权谋指南底层翻身逻辑抖音同款成功励志底层翻身逻辑洞见人心人性 勘破人生至理</div>
-                    <div class="author">
-                      <div class="avatar">
-                        <a href=""></a>
-                      </div>
-                      <div class="name">
-                        frenkie
-                      </div>
-                      <div class="level">Lv10</div>
-                      <div class="career">
-                        football player
-                      </div>
-                    </div>
-                    <div class="other">
-                      <div class="price free">
-                        <div class="price_now">$100</div>
-                        <div class="price_used">$50</div>
-                      </div>
-                      <div class="progress">
-                        <div class="state">已更新</div>
-                        <div class="chapter">200节</div>
-                        <div class="interval">·</div>
-                        <div class="customer">200人已购买</div>
-                      </div>
-                    </div>
-                    <div class="discount">
-                      首单券后价
-                    </div>
-                </div>
-              </a>
-            </li>
-            <li>
-              <a href="">
-                <div class="cover">1</div>
-                <div class="information">
-                  <h3>窥破天机</h2>
-                    <div class="text">智斗权谋指南底层翻身逻辑抖音同款成功励志底层翻身逻辑洞见人心人性 勘破人生至理智斗权谋指南底层翻身逻辑抖音同款成功励志底层翻身逻辑洞见人心人性
-                      勘破人生至理智斗权谋指南底层翻身逻辑抖音同款成功励志底层翻身逻辑洞见人心人性 勘破人生至理</div>
-                    <div class="author">
-                      <div class="avatar">
-                        <a href=""></a>
-                      </div>
-                      <div class="name">
-                        frenkie
-                      </div>
-                      <div class="levle">10</div>
-                      <div class="career">
-                        football player
-                      </div>
-                    </div>
-                    <div class="other">
-                      <div class="price free">
-                        <span>免费</span>
-                      </div>
-                      <div class="progress">
-                        <div class="state">已更新</div>
-                        <div class="chapter">200节</div>
-                        <div class="interval">·</div>
-                        <div class="customer">200人已购买</div>
-                      </div>
-                    </div>
-                </div>
-              </a>
-            </li>
           </ul>
         </div>
       </div>
@@ -200,7 +193,7 @@
       </div>
     </div>
   </div>
-    <div class="float">
+  <div class="float">
     <div class="advice">
       <a href="./advice.html">
         <span class="iconfont icon-shuxin"></span>
@@ -236,8 +229,8 @@
       </a>
     </div>
   </div>
-    <script src="../Js/main.js"></script>
-    <script type="module" src="../Js/course.js"></script>
+  <script src="../Js/main.js"></script>
+  <script type="module" src="../Js/course.js"></script>
 </body>
 
 </html>
